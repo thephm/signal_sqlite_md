@@ -18,7 +18,7 @@ from typing import Any, Iterable
 
 # Resolve sibling repositories by absolute path so imports do not depend on cwd.
 SCRIPT_DIR = Path(__file__).resolve().parent
-HAL_DIR = SCRIPT_DIR.parent / "hal"
+HAL_DIR = SCRIPT_DIR.parent / "hal_py"
 MESSAGE_MD_DIR = SCRIPT_DIR.parent / "message_md"
 
 if str(HAL_DIR) not in sys.path:
