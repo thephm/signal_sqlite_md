@@ -17,7 +17,7 @@ import re
 import logging
 
 import sys
-sys.path.insert(1, '../hal/')
+sys.path.insert(1, '../hal_py/')
 import person
 import identity
 sys.path.insert(1, '../message_md/')
